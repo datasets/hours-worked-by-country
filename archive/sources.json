@@ -1,0 +1,19 @@
+{
+  "retrieved": "2026-12-05",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "avg-ann-hrs-wkd.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD/all?format=csvfilewithlabels",
+      "bytes": 1330010,
+      "sha256": "af224daff675ff3637940c25d70e266efe5e00fa84dd897eae049b7e4f001629",
+      "rows": 3835
+    },
+    {
+      "name": "avg-ann-hrs-wkd-structure.xml",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ELS.SAE/DSD_HW@DF_AVG_ANN_HRS_WKD/latest?references=all",
+      "bytes": 1270099,
+      "sha256": "9a2edfdf46e48b60f65bfdc4f90313ea03868b963885fc028268767df256edb3"
+    }
+  ]
+}
