@@ -37,8 +37,9 @@
     }
   ],
   "upkeep": {
-    "mode": "frozen",
-    "snapshot": "2026-12-05"
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml"
   },
   "resources": [
     {
