@@ -3,16 +3,16 @@ The average person in work in the OECD put in about 1,740 hours in 2025, down 15
 ## What stands out
 
 - **Hours have fallen almost everywhere.** All 19 countries with figures for both 1970 and 2025 work fewer hours now. Germany is down 32% (1,960 to 1,330), Japan 29% (2,240 to 1,600), France 25% (1,990 to 1,500). The United States fell only 8%, from 1,950 to 1,800.
-- **Korea is catching up fast.** Its figures start in 2008 at 2,230 hours and were 1,830 in 2025, a fall of 18%.
+- **Korea's reported hours fell 18% between 2008 and 2025,** from 2,230 to 1,830. Its series starts in 2008.
 - **Covid cut hours and they have not come all the way back.** The OECD average dropped from 1,770 in 2019 to 1,690 in 2020, and was 1,740 in 2025.
-- **A four-day week is 1,664 hours** (32 hours for 52 weeks). In 2025, 21 of the 38 OECD members already average fewer than that per worker, among them Germany, France, the Netherlands, the United Kingdom and Japan. This is an average over everyone in work, part-timers included, so it does not mean those workers are on a four-day week; it shows how far the average has already fallen.
-- **Levels still differ widely,** but OECD warns against ranking them (see Caveats). Colombia, Mexico and Costa Rica are above 2,100 hours; Germany, Denmark and Norway are below 1,400.
+- **A four-day week of 32 hours, over 52 weeks, is 1,664 hours.** That is only a benchmark, not hours actually worked on that schedule. In 2025, 21 of the 36 OECD members with a 2025 figure reported fewer hours than that per worker, among them Germany, France, the Netherlands, the United Kingdom and Japan. The figure averages everyone in work, part-timers included, and holidays and sick leave, so it does not mean those workers are on a four-day week.
+- **Reported levels differ,** but OECD warns that its sources differ too, so do not rank countries on them (see Caveats). The highest reported figures are Colombia's 2,220 (2024), Mexico's 2,210 and Costa Rica's 2,180 (2025); the lowest are Germany's 1,330, Denmark's 1,370 and Norway's 1,390 (2025).
 
 ## Data
 
 OECD's "Average annual hours actually worked per worker": total hours worked over the year divided by the average number of people in employment, part-time workers included.
 
-- `data/hours-worked.csv`: one row per country and year, 1950 to 2025 (2,064 rows, 45 countries). Columns: `country_code`, `country`, `oecd_member`, `year`, `hours_per_worker` (employees and the self-employed together) and `hours_per_employee` (employees only). Values are OECD's, unchanged. Either hours column is blank where OECD has no figure.
+- `data/hours-worked.csv`: one row per country and year, 1950 to 2025 (2,064 rows, 45 countries). Columns: `country_code`, `country`, `oecd_member`, `year`, `hours_per_worker` (employees and the self-employed together) and `hours_per_employee` (employees only). Values are OECD's, unchanged. Either hours column is blank where OECD has no figure, and a country-year with neither is left out (OECD lists Colombia 2025 with no value).
 - `data/oecd-average.csv`: OECD's own average for all members, 1970 to 2025 (56 rows), with the same two hours columns.
 - `data/latest.csv`: each country's latest year with a figure, highest hours first (45 rows): 2025 for 41 countries, 2024 for Colombia and Peru, 2021 for Türkiye and 2020 for Russia.
 
@@ -38,7 +38,7 @@ Selected values (`hours_per_worker`):
 - **Sources change over time.** OECD's notes say it provides historical data for members over as long a period as possible, often from before they joined, and the underlying surveys changed. Breaks are not flagged in the data. OECD's labour force notes say data for unified Germany are available from 1991; OECD does not say whether Germany's earlier hours cover West Germany only, and the series shows no jump at 1991.
 - **The OECD average** is OECD's own aggregate, not a simple mean of the country rows. Its 2025 values carry more decimals than the country rows because OECD publishes them that way.
 - **OECD's own flag.** OECD marks the dataflow as non-production in its structure file. Every observation has status "normal value".
-- **Employees only starts later.** `hours_per_employee` is missing for Peru and for some countries' early years.
+- **Employee-series coverage differs.** `hours_per_employee` is missing for Peru and for some countries' early years, and starts earlier than `hours_per_worker` for a few (Denmark from 1966).
 
 ## Source and licence
 
@@ -50,4 +50,4 @@ Licence: OECD [Terms & Conditions](https://www.oecd.org/en/about/terms-condition
 
 ## Upkeep
 
-UPKEEP_PLACEHOLDER
+Frozen: a snapshot retrieved on 2026-12-05. OECD updates these statistics about once a year. A refresh job could not be set up because OECD's SDMX API answers HTTP 500 to GitHub Actions runners (tested on 2026-12-05, after the same request worked from a normal network). To refresh, run `node scripts/fetch.mjs` and `node scripts/build.mjs` from a normal network (OECD sometimes answers 429 or 500 to bursts, so the fetch waits and retries), then update the figures in this README and the view descriptions. The build stops if the structure or the numbers stop making sense.

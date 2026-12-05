@@ -2,13 +2,13 @@
   "name": "hours-worked-by-country",
   "title": "Hours Worked per Worker by Country",
   "description": "Average hours worked per year by each person in work, for 45 countries, back to 1950 for the US, France and Sweden. The OECD average fell from about 2,030 hours in 1970 to 1,740 in 2025, 15% fewer.",
-  "status": "monitored",
+  "status": "structured",
   "keywords": [
     "hours worked by country",
     "average annual hours worked",
     "working hours by country",
     "annual hours worked per worker",
-    "average working hours per week by country",
+    "average annual working hours by country",
     "four-day week",
     "OECD hours worked",
     "working time",
@@ -37,9 +37,8 @@
     }
   ],
   "upkeep": {
-    "mode": "living",
-    "refresh": "annual",
-    "workflow": ".github/workflows/update.yml"
+    "mode": "frozen",
+    "snapshot": "2026-12-05"
   },
   "resources": [
     {
@@ -189,7 +188,7 @@
     {
       "name": "oecd-average",
       "title": "Average hours worked per worker, OECD, since 1970",
-      "description": "OECD average of annual hours actually worked per person in work. It fell from about 2,030 in 1970 to 1,740 in 2025, 15% fewer: about seven 40-hour weeks. The dashed line is a four-day week of 32 hours for 52 weeks, 1,664 hours.",
+      "description": "OECD average of annual hours actually worked per person in work. It fell from about 2,030 in 1970 to 1,740 in 2025, 15% fewer: about seven 40-hour weeks. The dashed line is a benchmark, not a measurement: 32 hours for 52 weeks, 1,664 hours.",
       "resourceName": "oecd-average",
       "specType": "plot",
       "spec": {
@@ -272,7 +271,7 @@
               {
                 "year": 1970,
                 "hours_per_worker": 1664,
-                "label": "Four-day week, 32 hours: 1,664"
+                "label": "Benchmark, 32 hours x 52 weeks: 1,664"
               }
             ],
             "x": "year",

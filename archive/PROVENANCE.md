@@ -27,4 +27,4 @@ OECD Terms & Conditions, section 3 "Data": quoted in full in the README. It perm
 
 ## Upkeep test
 
-UPKEEP_TEST_PLACEHOLDER
+On 2026-12-05 the fetch (`node scripts/fetch.mjs`, five attempts over about two and a half minutes) was run on a GitHub Actions runner (workflow run https://github.com/datasets/hours-worked-by-country/actions/runs/47521327684): OECD answered HTTP 500 every time, while the same request returned 200 from a normal network minutes before and after. The dataset is therefore frozen (no refresh workflow); the same happened to tax-revenue-by-country.
