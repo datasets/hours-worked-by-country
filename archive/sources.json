@@ -12,8 +12,8 @@
     {
       "name": "avg-ann-hrs-wkd-structure.xml",
       "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ELS.SAE/DSD_HW@DF_AVG_ANN_HRS_WKD/latest?references=all",
-      "bytes": 1270099,
-      "sha256": "9a2edfdf46e48b60f65bfdc4f90313ea03868b963885fc028268767df256edb3"
+      "bytes": 1270101,
+      "sha256": "5b31f2a933fb3ad7da058e6498215527e443df72c7718d12156ae229e816bb02"
     }
   ]
 }

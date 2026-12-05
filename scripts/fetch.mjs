@@ -9,6 +9,7 @@
 // (URL, bytes, sha256, date). Every request carries an identified User-Agent with a project contact;
 // no personal details. The fetch fails loudly on any HTTP error or a non-CSV answer.
 
+import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -22,15 +23,20 @@ const FLOW = "DSD_HW@DF_AVG_ANN_HRS_WKD";
 
 const sha = (b) => createHash("sha256").update(b).digest("hex");
 
-async function get(url) {
+// curl, not Node's fetch: OECD answers Node's HTTP/1.1 client with HTTP 500 on the larger files and to
+// GitHub Actions runners (the same URL returns 200 to curl). It also rate-limits with 429 or 500, so
+// space requests 15 s apart and retry with back-off. Pattern: datasets/plastic-waste-by-country.
+const pause = (ms) => new Promise((r) => setTimeout(r, ms));
+async function get(url, accept) {
+  await pause(15000);
+  const args = ["-sS", "--fail", "--compressed", "-L", "-A", UA];
+  if (accept) args.push("-H", `Accept: ${accept}`);
   for (let attempt = 1; ; attempt++) {
     try {
-      const res = await fetch(url, { headers: { "User-Agent": UA } });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return Buffer.from(await res.arrayBuffer());
+      return execFileSync("curl", [...args, url], { maxBuffer: 256 * 1024 * 1024 });
     } catch (e) {
-      if (attempt >= 5) throw new Error(`${url}: ${e.message}`);
-      await new Promise((r) => setTimeout(r, 15000 * attempt)); // OECD answers 429 to bursts
+      if (attempt >= 8) throw new Error(`${url}: ${String(e.stderr ?? e.message).trim()}`);
+      await pause(30000 * attempt);
     }
   }
 }
