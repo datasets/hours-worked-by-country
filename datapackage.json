@@ -1,7 +1,7 @@
 {
   "name": "hours-worked-by-country",
   "title": "Hours Worked per Worker by Country",
-  "description": "Average hours worked per year by each person in work, for 45 countries, back to 1950 for the US, France and Sweden. The OECD average fell from about 2,030 hours in 1970 to 1,740 in 2025, 15% fewer.",
+  "description": "The average worker in the OECD put in about 1,740 hours in 2025, 15% fewer than in 1970. Average hours worked per year by each person in work, for 45 countries, back to 1950 for the US, France and Sweden.",
   "status": "structured",
   "keywords": [
     "hours worked by country",
@@ -188,7 +188,7 @@
   "views": [
     {
       "name": "oecd-average",
-      "title": "Average hours worked per worker, OECD, since 1970",
+      "title": "Workers in rich countries put in 15% fewer hours than in 1970",
       "description": "OECD average of annual hours actually worked per person in work. It fell from about 2,030 in 1970 to 1,740 in 2025, 15% fewer: about seven 40-hour weeks. The dashed line is a benchmark, not a measurement: 32 hours for 52 weeks, 1,664 hours.",
       "resourceName": "oecd-average",
       "specType": "plot",
@@ -287,7 +287,7 @@
     },
     {
       "name": "germany-us-japan",
-      "title": "Hours worked per worker: Germany, Japan and the United States",
+      "title": "German working hours have fallen by a third since 1970, American hours by only 8%",
       "description": "Germany's workers put in about 1,330 hours in 2025, down a third from 1,960 in 1970. Japan fell from 2,240 to 1,600. The United States, at 1,800, fell only 8%. OECD advises comparing trends, not levels, across countries.",
       "resourceName": "hours-worked",
       "specType": "plot",
