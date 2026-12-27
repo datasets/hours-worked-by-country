@@ -6,7 +6,7 @@ The average person in work in the OECD put in about 1,740 hours in 2025, down 15
 - **Korea's reported hours fell 18% between 2008 and 2025,** from 2,230 to 1,830. Its series starts in 2008.
 - **Covid cut hours and they have not come all the way back.** The OECD average dropped from 1,770 in 2019 to 1,690 in 2020, and was 1,740 in 2025.
 - **A four-day week of 32 hours, over 52 weeks, is 1,664 hours.** That is only a benchmark, not hours actually worked on that schedule. In 2025, 21 of the 36 OECD members with a 2025 figure reported fewer hours than that per worker, among them Germany, France, the Netherlands, the United Kingdom and Japan. The figure averages everyone in work, part-timers included, and holidays and sick leave, so it does not mean those workers are on a four-day week.
-- **Reported levels differ,** but OECD warns that its sources differ too, so do not rank countries on them (see Caveats). The highest reported figures are Colombia's 2,220 (2024), Mexico's 2,210 and Costa Rica's 2,180 (2025); the lowest are Germany's 1,330, Denmark's 1,370 and Norway's 1,390 (2025).
+- **Reported levels differ,** but OECD warns that its sources differ too, so do not rank countries on them (see Caveats). The highest reported figures are Peru's 2,260 and Colombia's 2,220 (2024), then Mexico's 2,210 and Costa Rica's 2,180 (2025); the lowest are Germany's 1,330, Denmark's 1,370 and Norway's 1,390 (2025).
 
 ## Data
 
